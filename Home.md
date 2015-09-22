@@ -20,7 +20,7 @@ If the array contains more than one element, the validator will check more than 
     {
      "validate": [
          { 
-           "type": "function" 
+           "type": "function",
            "fn"  : "function (str) {return str.length===3;}"
          }
      ]
@@ -29,7 +29,7 @@ If the array contains more than one element, the validator will check more than 
      "validate": [
          "color white",
          { 
-           "type": "function" 
+           "type": "function", 
            "fn"  : "function (str) {return str.length===3;}"
          }
      ]
