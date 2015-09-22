@@ -1,24 +1,26 @@
 Welcome to the r.cocetta/ kano-draw wiki!
 
-# Ho to validate steps:
+# How to validate steps:
 
-Rules is an array of either `string` or `object`
+**`validate` is either a single element or an array of either `string` or `object`**
 
-If an element is a string it'll be considered a regex, if it's an object it'll be validated depending on the type. For the moment we only have `type: function` which will contain a `function` which can receive a string representing the line that it's validating. 
+If an element is a string it'll be considered a regex, if it's an object it'll be validated depending on the type. For the moment we only have `type: fn` which will contain a `function` which can receive a string representing the line that it's validating. 
+
+The prefix `@@` tells the validator that it has to escape the string to be a `RegExp`.
+
+You might want to use `@@` when validating against something like `@@mosquito = (x,y) ->`
 
 If the array contains more than one element, the validator will check more than 1 line.
 
-```
+```json
 steps: [
     {
      ...
-     rules: [
-         '^for*.'
-     ]
+     validate:     "^for *"
     },
     {
      ...
-     rules: [
+     validate: [
          { 
            "type": "function" 
            "fn"  : "function (str) {return str.length===3;}"
@@ -27,7 +29,7 @@ steps: [
     },
     {
      ...
-     rules: [
+     validate: [
          'color white',
          { 
            "type": "function" 
