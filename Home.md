@@ -13,14 +13,12 @@ You might want to use `@@` when validating against something like `@@mosquito = 
 If the array contains more than one element, the validator will check more than 1 line.
 
 ```json
-steps: [
+"steps": [
     {
-     ...
-     validate:     "^for *"
+     "validate":     "^for *"
     },
     {
-     ...
-     validate: [
+     "validate": [
          { 
            "type": "function" 
            "fn"  : "function (str) {return str.length===3;}"
@@ -28,9 +26,8 @@ steps: [
      ]
     },
     {
-     ...
-     validate: [
-         'color white',
+     "validate": [
+         "color white",
          { 
            "type": "function" 
            "fn"  : "function (str) {return str.length===3;}"
