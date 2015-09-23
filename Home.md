@@ -38,6 +38,10 @@ If the array contains more than one element, the validator will check more than 
 ```
 
 #Examples
+By starting to play with Regular Expressions one can make the validation a bit smarter: optional spaces, escaped characters etc. 
+
+A good site to play with RegExes  is [https://regex101.com/](https://regex101.com/)
+
 
 ## Polygon
 ```json
