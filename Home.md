@@ -36,3 +36,38 @@ If the array contains more than one element, the validator will check more than 
 
 ]
 ```
+
+#Examples
+
+## Polygon
+```json
+        {
+            "hint": "Draw the knot - **type** `polygon 15, 15, -15, 15`",
+            "solution": "polygon 15, 15, -15, 15",
+            "validate": "^polygon 15, *15, *\\-15, *15$"
+        }
+```
+
+## For loop
+```json
+{
+            "hint": "Now open a loop - **type** `for x in [ 0 .. 25 ]`",
+            "solution": "for x in [ 0 .. 25 ]",
+            "validate": "for x in \\[ *0 *\\.\\. *25 *\\ *]"
+        },
+        {
+            "hint": "Inside this loop, open a second loop - **type** `for y in [ 0 .. 25 ]`",
+            "solution": "    for y in [ 0 .. 25 ]",
+            "validate": "^    for y in \\[ *0 *\\.\\. *25 *\\]$"
+        },
+        {
+            "hint": "Move around, **type** `moveTo x * 20, y * 20`",
+            "solution": "        moveTo x * 20, y * 20",
+            "validate": "^        moveTo x *\\* *20, *y *\\* *20$"
+        },
+        {
+            "hint": "Now for the dots - **type** `circle 6`",
+            "solution": "        circle 6",
+            "validate": "^        circle 6$"
+        }
+```
