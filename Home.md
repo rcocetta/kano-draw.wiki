@@ -1,4 +1,4 @@
-Welcome to the r.cocetta/ kano-draw wiki!
+Recently a new validator was written: here is how it works.
 
 # How to validate steps:
 
