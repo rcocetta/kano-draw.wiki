@@ -42,7 +42,15 @@ By starting to play with Regular Expressions one can make the validation a bit s
 
 A good site to play with RegExes  is [https://regex101.com/](https://regex101.com/)
 
-
+## A simple move 
+Optional space needs a `*`*
+```
+        {
+            "hint": "Move down by 100 - **type** `move 0, 100`",
+            "solution": "move 0, 100",
+            "validate": "^move 0, *100$"
+        }
+```
 ## Polygon
 ```json
         {
