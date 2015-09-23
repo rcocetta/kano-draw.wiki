@@ -40,6 +40,10 @@ If the array contains more than one element, the validator will check more than 
 #Examples
 By starting to play with Regular Expressions one can make the validation a bit smarter: optional spaces, escaped characters etc. 
 
+Note: You can find more examples by looking at the "test" Directory (temporary note: only on the validator branch).
+
+
+
 A good site to play with RegExes  is [https://regex101.com/](https://regex101.com/)
 
 ## A simple move 
@@ -59,7 +63,18 @@ Optional space needs a `*`*
             "validate": "^polygon 15, *15, *\\-15, *15$"
         }
 ```
-
+## Array of checks
+Less hints for more checks? 
+```json
+        {
+            "hint": "Top it with a cheesy yellow circle of size 195",
+            "solution": "color yellow\ncircle 195",
+            "validate": [
+                "^color yellow$",
+                "^circle 195$"
+            ]
+        }
+```
 ## For loop
 ```json
 {
