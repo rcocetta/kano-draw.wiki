@@ -43,6 +43,16 @@ If the array contains more than one element, the validator will check more than 
 
 ]
 ```
+### Behaviour and Special cases
+
+When you write a `solution` or `validate` string it'll be automatically escaped for
+   * `[ ] .. `
+   * `^` and `$` added at beginning and end
+   * Flexible whitespaces will be added for `[] , ..` and after the first command
+
+   * if you prefix your rule with `@@` all the regex characters will be escaped, but no other flexibility on the spaces etc. will be added (I don't know if this is still useful)
+   * if you prefix your rule with `__` double underscore it'll be considered a regex as it is and no trasnformation will be applied.
+
 
 #Examples
 By starting to play with Regular Expressions one can make the validation a bit smarter: optional spaces, escaped characters etc. 
