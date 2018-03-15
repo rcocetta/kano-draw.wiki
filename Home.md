@@ -51,7 +51,7 @@ When you write a `solution` or `validate` string it'll be automatically escaped 
    * Flexible whitespaces will be added for `[] , ..` and after the first command
 
    * if you prefix your rule with `@@` all the regex characters will be escaped, but no other flexibility on the spaces etc. will be added (I don't know if this is still useful)
-   * if you prefix your rule with `__` double underscore it'll be considered a regex as it is and no trasnformation will be applied.
+   * if you prefix your rule with `__` double underscore it'll be considered a regex as it is and no transformation will be applied.
 
 
 #Examples
@@ -98,7 +98,7 @@ Less hints for more checks?
         },
         {
             "hint": " NOTE ANOTHER WAY TO VALIDATE IT (the difference in spaces) Inside this loop,  open a second loop - **type** `for y in [ 0 .. 25 ]`",
-            "solution": "    for y in [ 0 .. 25 ]"
+            "solution": "    for y in [ 0 .. 25 ]",
             "validate": "    for y in [ 0..25 ]"
         },
         {
