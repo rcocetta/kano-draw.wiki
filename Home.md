@@ -4,7 +4,7 @@ Recently a new validator was written: here is how it works.
 
 In most cases (where you have only a simple line), you'll need to just write the line in the `solution` key of the steps and the system will escape it in a way that it gets validated.
 
-In case you need something more, than you can get the more advance features using the `validate` key;
+In case you need something more, than you can get the more advanced features using the `validate` key;
 
 ## Validate
 
