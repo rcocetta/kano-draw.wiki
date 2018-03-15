@@ -23,7 +23,7 @@ If the array contains more than one element, the validator will check more than 
      "solution":     "move 5, 10"
     },
     {
-     solution: "aaa"
+     "solution": "aaa"
      "validate": [
          { 
            "type": "function",
